@@ -5,6 +5,10 @@
   <a href="https://ko-fi.com/prettierweb">Ko-fi</a>
 </p>
 
+<p align="center">
+  <img src="img/dock.webp" width="560" alt="Prettier Web app dock">
+</p>
+
 <br>
 
 ### Daily Drivers
