@@ -1,7 +1,7 @@
 <h1 align="center">prettierweb</h1>
 
 <p align="center">
-  Small, sharp tools for Windows 11, music, gaming, and AI coding agents.<br>
+  I can't stop creating<br>
   <a href="https://ko-fi.com/prettierweb">Ko-fi</a>
 </p>
 
