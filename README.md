@@ -6,16 +6,16 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/prettierweb/t3-mods"><img src="img/dock-0.webp" width="52" alt="T3 Mods"></a>
-  <a href="https://github.com/prettierweb/winv"><img src="img/dock-1.webp" width="52" alt="WinV"></a>
-  <a href="https://github.com/prettierweb/kani-browser"><img src="img/dock-2.webp" width="52" alt="Kani Browser"></a>
-  <a href="https://prettierweb.com"><img src="img/dock-3.webp" width="52" alt="Prettier Web"></a>
-  <a href="https://prettierweb.com"><img src="img/dock-4.webp" width="52" alt="Prettier Web"></a>
-  <a href="https://prettierweb.com"><img src="img/dock-5.webp" width="52" alt="Prettier Web"></a>
-  <a href="https://github.com/prettierweb/airwindows-chain"><img src="img/dock-6.webp" width="52" alt="Airwindows Chain"></a>
-  <a href="https://prettierweb.com"><img src="img/dock-7.webp" width="52" alt="Prettier Web"></a>
-  <a href="https://prettierweb.com"><img src="img/dock-8.webp" width="52" alt="Prettier Web"></a>
-  <a href="https://github.com/prettierweb/atrium"><img src="img/dock-9.webp" width="52" alt="Atrium"></a>
+  <a href="https://prettierweb.com/projects/#stockist" title="Stockist"><img src="img/dock-0.webp" width="52" alt="Stockist"></a>
+  <a href="https://github.com/prettierweb/winv" title="WinV"><img src="img/dock-1.webp" width="52" alt="WinV"></a>
+  <a href="https://prettierweb.com/projects/#kani" title="Kani Browser"><img src="img/dock-2.webp" width="52" alt="Kani Browser"></a>
+  <a href="https://prettierweb.com/projects/#ellavicious" title="Ella V"><img src="img/dock-3.webp" width="52" alt="Ella V"></a>
+  <a href="https://prettierweb.com/projects/#daygo" title="Daygo City"><img src="img/dock-4.webp" width="52" alt="Daygo City"></a>
+  <a href="https://prettierweb.com/projects/#grid" title="The Grid"><img src="img/dock-5.webp" width="52" alt="The Grid"></a>
+  <a href="https://prettierweb.com/projects/#needle" title="Needle House"><img src="img/dock-6.webp" width="52" alt="Needle House"></a>
+  <a href="https://github.com/prettierweb/atrium" title="Atrium"><img src="img/dock-7.webp" width="52" alt="Atrium"></a>
+  <a href="https://prettierweb.com/projects/#cantmute" title="Can’t Mute Me"><img src="img/dock-8.webp" width="52" alt="Can’t Mute Me"></a>
+  <a href="https://prettierweb.com/projects/#paddock" title="Paddock"><img src="img/dock-9.webp" width="52" alt="Paddock"></a>
 </p>
 
 <br>
