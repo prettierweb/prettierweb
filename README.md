@@ -2,7 +2,7 @@
 
 <p align="center">
   I can't stop creating<br>
-  <a href="https://ko-fi.com/prettierweb">Ko-fi</a>
+  <a href="https://prettierweb.com">prettierweb.com</a> &middot; <a href="https://ko-fi.com/prettierweb">Ko-fi</a>
 </p>
 
 <p align="center">
@@ -43,16 +43,16 @@
 
 ### Gaming
 
-- [**Rewire**](https://github.com/prettierweb/rewire) — Play your PS5 with keyboard and mouse over Remote Play. GTA-style layouts, one-click rebinding, tuned mouse aim.
+- [**Rewire**](https://github.com/prettierweb/rewire): Play your PS5 with keyboard and mouse over Remote Play. GTA-style layouts, one-click rebinding, tuned mouse aim.
 
 <br>
 
 ### AI Agents
 
-- [**T3 Mods**](https://github.com/prettierweb/t3-mods) — Lanes, status bar, themes, and chat sync for T3 Code on Windows.
-- [**Run It and Look**](https://github.com/prettierweb/run-it-and-look) — A skill that makes your coding agent run the thing and look at it before saying done.
-- [**Opus or Fable**](https://github.com/prettierweb/opus-or-fable) — Claude Code skills for model/effort selection and cross-model review.
+- [**T3 Mods**](https://github.com/prettierweb/t3-mods): Lanes, status bar, themes, and chat sync for T3 Code on Windows.
+- [**Run It and Look**](https://github.com/prettierweb/run-it-and-look): A skill that makes your coding agent run the thing and look at it before saying done.
+- [**Opus or Fable**](https://github.com/prettierweb/opus-or-fable): Claude Code skills for model/effort selection and cross-model review.
 
 <br>
 
-<p align="center"><sub>Most repos are small enough to read in one sitting — look for <code>AGENTS.md</code>, fork them, and bend them to your own workflow.</sub></p>
+<p align="center"><sub>Most repos are small enough to read in one sitting: look for <code>AGENTS.md</code>, fork them, and bend them to your own workflow.</sub></p>
