@@ -6,7 +6,16 @@
 </p>
 
 <p align="center">
-  <img src="img/dock.webp" width="560" alt="Prettier Web app dock">
+  <a href="https://github.com/prettierweb/t3-mods"><img src="img/dock-0.webp" width="52" alt="T3 Mods"></a>
+  <a href="https://github.com/prettierweb/winv"><img src="img/dock-1.webp" width="52" alt="WinV"></a>
+  <a href="https://github.com/prettierweb/kani-browser"><img src="img/dock-2.webp" width="52" alt="Kani Browser"></a>
+  <a href="https://prettierweb.com"><img src="img/dock-3.webp" width="52" alt="Prettier Web"></a>
+  <a href="https://prettierweb.com"><img src="img/dock-4.webp" width="52" alt="Prettier Web"></a>
+  <a href="https://prettierweb.com"><img src="img/dock-5.webp" width="52" alt="Prettier Web"></a>
+  <a href="https://github.com/prettierweb/airwindows-chain"><img src="img/dock-6.webp" width="52" alt="Airwindows Chain"></a>
+  <a href="https://prettierweb.com"><img src="img/dock-7.webp" width="52" alt="Prettier Web"></a>
+  <a href="https://prettierweb.com"><img src="img/dock-8.webp" width="52" alt="Prettier Web"></a>
+  <a href="https://github.com/prettierweb/atrium"><img src="img/dock-9.webp" width="52" alt="Atrium"></a>
 </p>
 
 <br>
